@@ -149,6 +149,14 @@ class Music(core.Cog):
             view = discord.ui.LayoutView()
             view.add_item(container)
             await ctx.send(view=view, ephemeral=True)
+            return
+
+        if isinstance(error, wavelink.LavalinkException) and error.status == 404:
+            ctx.command.extras["handled"] = True
+            assert ctx.author.voice is not None
+            assert isinstance(ctx.author.voice, Player)
+            await ctx.send("Lost connection to music server. Attempting to reconnect...", ephemeral=True)
+            await self._reconnect(ctx.author.voice)
 
     @core.Cog.listener()
     async def on_wavelink_node_ready(self, payload: wavelink.NodeReadyEventPayload) -> None:

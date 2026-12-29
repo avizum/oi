@@ -387,7 +387,7 @@ class ControllerContainer(ui.Container["PlayerController"]):
             )
             self.now_playing.accessory = ui.Thumbnail(track.artwork or placeholder_thumb)
 
-        if vc.queue.mode is QueueMode.loop:
+        if vc.queue.mode is QueueMode.loop and not vc.queue.is_empty:
             loop_track = vc.queue.get()
             joined = (
                 f"> [[Looping] {loop_track.title}]({loop_track.uri}) |"
