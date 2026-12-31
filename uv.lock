@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.14"
 
 [[package]]
@@ -539,7 +539,7 @@ wheels = [
 
 [[package]]
 name = "wavelink"
-version = "3.5.2"
+version = "3.5.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -548,9 +548,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "yarl" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e9/88/869b1ed13c121b4ec339fa73043946cada306e3a610032275b96dca4fd16/wavelink-3.5.2.tar.gz", hash = "sha256:a4ee03fd43e9cc246e2659f57c278d562c8e1889e99514358aebf0d164d45f85", size = 50901, upload-time = "2026-04-23T11:20:54.318Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/02/b9/3d0783eb2d18d30946d7b94ce62959a15abdcb65c22bd4ec4c5106ac0079/wavelink-3.5.3.tar.gz", hash = "sha256:2ec769128f570c3de97f26b864e30f729c2f867db726568268a0eabd56f9d8ae", size = 51638, upload-time = "2026-12-27T08:57:31.145Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6f/19/c25d9fdf4a80c161aaf6f646464abed25d9c4e68170585d2db357a53666f/wavelink-3.5.2-py3-none-any.whl", hash = "sha256:21cb33b9002c90a9ce4ece6ce05825101ff8d9363275cd01bda6d6261307444a", size = 66856, upload-time = "2026-04-23T11:20:52.488Z" },
+    { url = "https://files.pythonhosted.org/packages/f2/b0/3947fb2fd80b0c72bab67a121ba9e5fc9816b75c1cc94a643d4d67576bd7/wavelink-3.5.3-py3-none-any.whl", hash = "sha256:8017303f20ff5acaa20bdeace8d2087a0e73244dfd4fb25b2234a9fd289125e9", size = 66906, upload-time = "2026-12-27T08:57:29.625Z" },
 ]
 
 [[package]]
